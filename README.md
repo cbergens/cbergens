@@ -6,18 +6,18 @@
 
 ### My name is Charles Bergenske. I am a student at the University of California, Santa Cruz, pursuing a Robotics Engineering B.S. with an Electrical Engineering Minor.  :robot:
 
-### Some of my interests include:
+### Project Repositories:
 
-- Robotics Oriented Computer Vision 💻👁️
+Center of Gravity Configurable Drone Controller:
 
-- Done Dynamics/Aviation ✈️
+- [Cascaded PID Controller - MATLAB](https://github.com/cbergens/Drone-Control)
+
+BDX-R, RL-Driven Bipedal Robot:
+
+- [Isaac Lab Project](https://github.com/cbergens/BDX-R-IsaacLab-Belief)
+
+- [Sim Controller ROS2 Node (Python)](https://github.com/cbergens/BDXR_controller)
   
-- Control Theory 📈
-
-- Reinforcement Learning (Along with other types of machine learning!) 💻🧠
-
-Eventually, I would like to combine these interests, utilizing ML-based computer vision, control theory, and reinforcement learning in composition with other ML tools to build and engineer multi modal, socially-interactive robotics.
-
 ### As a robotics engineer, I also hold skills in electrical, mechanical, and computer engineering. To view my full skillset, check out my ***[LinkedIn](https://www.linkedin.com/in/charles-bergenske-1b4123307)***!
 
 ## In My Free Time
