@@ -2,7 +2,7 @@
 
 ## A Little Bit About Me
 
-<img src="README_imgs/Charles.jpeg" alt="Image" width=400>
+<img src="README_imgs/Charles.jpeg?raw=true" alt="Image" width=400>
 
 ### My name is Charles Bergenske. I am a student at the University of California, Santa Cruz, pursuing a Robotics Engineering B.S. with an Electrical Engineering Minor.  :robot:
 
@@ -11,6 +11,8 @@
 Center of Gravity Configurable Drone Controller:
 
 - [Cascaded PID Controller - MATLAB](https://github.com/cbergens/Drone-Control)
+  
+<img src="https://github.com/cbergens/cbergens/blob/185ea18ad49940b96fa2eb0bd3dce348fcc53ca3/README_imgs/Drone_Controller.gif" width=400>
 
 BDX-R, RL-Driven Bipedal Robot:
 
