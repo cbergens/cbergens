@@ -12,14 +12,16 @@ Center of Gravity Configurable Drone Controller:
 
 - [Cascaded PID Controller - MATLAB](https://github.com/cbergens/Drone-Control)
   
-<img src="https://github.com/cbergens/cbergens/blob/185ea18ad49940b96fa2eb0bd3dce348fcc53ca3/README_imgs/Drone_Controller.gif" width=400>
+<img src="https://github.com/cbergens/cbergens/blob/185ea18ad49940b96fa2eb0bd3dce348fcc53ca3/README_imgs/Drone_Controller.gif" width=600>
 
 BDX-R, RL-Driven Bipedal Robot:
 
 - [Isaac Lab Project](https://github.com/cbergens/BDX-R-IsaacLab-Belief)
 
 - [Sim Controller ROS2 Node (Python)](https://github.com/cbergens/BDXR_controller)
-  
+
+<img src="https://github.com/cbergens/cbergens/blob/c518e656e86038a17685c0a8894259d66e4554e6/README_imgs/BDXR.gif" width=600>
+
 ### As a robotics engineer, I also hold skills in electrical, mechanical, and computer engineering. To view my full skillset, check out my ***[LinkedIn](https://www.linkedin.com/in/charles-bergenske-1b4123307)***!
 
 ## In My Free Time
